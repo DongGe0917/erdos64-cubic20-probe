@@ -1,0 +1,25 @@
+{
+ "added": 3700742,
+ "base_clauses": 492998,
+ "c8_cut_vars": 3420,
+ "c8_path_clauses": 465120,
+ "elapsed_s": 224720.31945323944,
+ "encoding": "compact-c8-menger + cegar16/32",
+ "enum_s": 197.59701704978943,
+ "forbid": [
+  4,
+  8,
+  16
+ ],
+ "n": 20,
+ "pid": 65971,
+ "preset_c4": 14535,
+ "restarts": 0,
+ "rounds": 25191,
+ "solve_s": 224029.56207227707,
+ "solver": "Glucose4",
+ "started": "2026-11-30T16:13:50+0000",
+ "state": "running",
+ "top_var": 8760,
+ "updated": 1796279954.3234003
+}

@@ -1,0 +1,23 @@
+# cubic20_m3.out (driver stdout) — excerpt / 摘录
+# Full file on insta-inlid: /data/home/eg64run/m3/cubic20_m3.out
+# 699,898 bytes, sha256 4a0d640cc26e7f2eff1f0299e6f86a40d677b94e1fb062174bc6298391b185b8
+# --- first 12 lines (every-10-rounds progress prints) ---
+round 1: +162 (total 162), solve 11.33s, wall 11.5s
+round 10: +140 (total 1419), solve 0.02s, wall 21.1s
+round 20: +162 (total 2918), solve 0.28s, wall 33.8s
+round 30: +148 (total 4404), solve 0.25s, wall 38.3s
+round 40: +163 (total 5783), solve 0.89s, wall 47.2s
+round 50: +119 (total 7246), solve 0.79s, wall 55.3s
+round 60: +162 (total 8726), solve 0.02s, wall 65.2s
+round 70: +163 (total 10145), solve 0.02s, wall 76.8s
+round 80: +140 (total 11576), solve 0.49s, wall 82.4s
+round 90: +148 (total 12887), solve 0.36s, wall 85.0s
+round 100: +76 (total 14194), solve 0.17s, wall 87.5s
+round 110: +156 (total 15792), solve 0.30s, wall 92.6s
+# --- last 6 lines (run terminates with FATAL) ---
+round 25179: +124 (total 3699064), solve 6.50s, wall 224680.0s
+round 25180: +140 (total 3699204), solve 0.24s, wall 224680.2s
+round 25187: +162 (total 3700312), solve 26.16s, wall 224710.8s
+round 25189: +143 (total 3700583), solve 5.06s, wall 224718.0s
+round 25190: +159 (total 3700742), solve 2.36s, wall 224720.3s
+FATAL: candidate passed cycle scan but failed independent checker

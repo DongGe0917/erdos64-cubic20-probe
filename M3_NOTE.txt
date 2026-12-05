@@ -1,0 +1,8 @@
+MILESTONE-3 NOTE (2026-12-01, by M3 agent)
+- cubic30 (M2 line) was found DEAD on arrival: box rebooted, pid 23342 gone.
+  Checkpoint intact: results/cubic30 status round 21829, added 14802297.
+  NOT resumed by M3 (fleet decision). Resume cmd in M2 report section 5.
+- cubic20 (M2) checkpoint NOT touched.
+- M3 probe running here: run_cubic2.py --n 20 (compact-C8 encoding probe;
+  SAT direction would be a verified counterexample, UNSAT direction is
+  NOT a verdict -- encoding exactness refuted, see local 进展-03.md).

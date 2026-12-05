@@ -1,0 +1,50 @@
+# rounds.log — excerpt / 摘录
+# Full file on insta-inlid: /data/home/eg64run/m3/results/cubic20/rounds.log
+# 1,908,539 bytes, sha256 2ece37cbac1354c6fb02e5765bcc605024a27569c59f2b6071f4acf3d8cc9f76, 25,190 lines (one per completed round)
+# --- first 30 lines ---
+round 1: +162 clauses (total added 162), solve 11.33s, wall 11.5s
+round 2: +140 clauses (total added 302), solve 1.43s, wall 13.0s
+round 3: +144 clauses (total added 446), solve 1.30s, wall 14.3s
+round 4: +104 clauses (total added 550), solve 0.95s, wall 15.2s
+round 5: +140 clauses (total added 690), solve 0.01s, wall 15.2s
+round 6: +129 clauses (total added 819), solve 0.05s, wall 15.3s
+round 7: +169 clauses (total added 988), solve 3.14s, wall 18.5s
+round 8: +140 clauses (total added 1128), solve 0.49s, wall 19.0s
+round 9: +151 clauses (total added 1279), solve 2.13s, wall 21.1s
+round 10: +140 clauses (total added 1419), solve 0.02s, wall 21.1s
+round 11: +144 clauses (total added 1563), solve 2.83s, wall 24.0s
+round 12: +164 clauses (total added 1727), solve 3.96s, wall 27.9s
+round 13: +148 clauses (total added 1875), solve 0.99s, wall 28.9s
+round 14: +128 clauses (total added 2003), solve 0.54s, wall 29.5s
+round 15: +138 clauses (total added 2141), solve 1.01s, wall 30.5s
+round 16: +140 clauses (total added 2281), solve 0.63s, wall 31.1s
+round 17: +151 clauses (total added 2432), solve 1.63s, wall 32.8s
+round 18: +162 clauses (total added 2594), solve 0.66s, wall 33.4s
+round 19: +162 clauses (total added 2756), solve 0.09s, wall 33.6s
+round 20: +162 clauses (total added 2918), solve 0.28s, wall 33.8s
+round 21: +145 clauses (total added 3063), solve 0.23s, wall 34.1s
+round 22: +150 clauses (total added 3213), solve 0.75s, wall 34.8s
+round 23: +171 clauses (total added 3384), solve 0.78s, wall 35.6s
+round 24: +162 clauses (total added 3546), solve 0.12s, wall 35.8s
+round 25: +145 clauses (total added 3691), solve 0.98s, wall 36.8s
+round 26: +145 clauses (total added 3836), solve 0.02s, wall 36.8s
+round 27: +140 clauses (total added 3976), solve 1.19s, wall 38.0s
+round 28: +140 clauses (total added 4116), solve 0.01s, wall 38.0s
+round 29: +140 clauses (total added 4256), solve 0.01s, wall 38.0s
+round 30: +148 clauses (total added 4404), solve 0.25s, wall 38.3s
+# --- last 15 lines ---
+round 25176: +138 clauses (total added 3698624), solve 6.61s, wall 224672.6s
+round 25177: +158 clauses (total added 3698782), solve 0.79s, wall 224673.4s
+round 25178: +158 clauses (total added 3698940), solve 0.02s, wall 224673.5s
+round 25179: +124 clauses (total added 3699064), solve 6.50s, wall 224680.0s
+round 25180: +140 clauses (total added 3699204), solve 0.24s, wall 224680.2s
+round 25181: +181 clauses (total added 3699385), solve 0.19s, wall 224680.4s
+round 25182: +144 clauses (total added 3699529), solve 0.18s, wall 224680.6s
+round 25183: +139 clauses (total added 3699668), solve 1.95s, wall 224682.6s
+round 25184: +173 clauses (total added 3699841), solve 0.82s, wall 224683.4s
+round 25185: +181 clauses (total added 3700022), solve 0.60s, wall 224684.0s
+round 25186: +128 clauses (total added 3700150), solve 0.66s, wall 224684.7s
+round 25187: +162 clauses (total added 3700312), solve 26.16s, wall 224710.8s
+round 25188: +128 clauses (total added 3700440), solve 2.05s, wall 224712.9s
+round 25189: +143 clauses (total added 3700583), solve 5.06s, wall 224718.0s
+round 25190: +159 clauses (total added 3700742), solve 2.36s, wall 224720.3s
